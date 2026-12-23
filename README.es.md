@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img alt="Trabajando: lo que ve el público, las escenas abajo y lo propio del oficio a los costados" src="capturas/trabajo.jpg" width="860">
+  <img alt="La pantalla de inicio: plantillas, lo guardado y el asistente" src="docs/screenshots/es/start.jpg" width="860">
 </p>
 
 En una reunión híbrida, los que están en su casa suelen ver una mesa a lo lejos y escuchar la mitad. OurMeet les
@@ -31,11 +31,11 @@ muestra quién habla, el documento y el tema, y guarda la grabación para el que
 - **Pedir lo que necesitás con tus palabras.** «Armá la reunión del lunes con los temas pendientes», «¿Qué quedó
   pendiente del lunes pasado?». El asistente incluido lo hace.
 
-## Arrancá con una reunión armada, no con una pantalla vacía
-
 <p align="center">
-  <img alt="La pantalla de inicio: plantillas, lo guardado y el asistente" src="capturas/inicio.jpg" width="860">
+  <img alt="Trabajando: lo que ve el público, las escenas abajo y lo propio del oficio a los costados" src="docs/screenshots/es/work.jpg" width="860">
 </p>
+
+## Arrancá con una reunión armada, no con una pantalla vacía
 
 | Plantilla | Para cuándo |
 |---|---|
@@ -50,7 +50,7 @@ grabación: preparar, invitar, probar, reunión y terminar.
 Cuatro temas cambian todo el aspecto con un clic: Coral, Bosque, Ciruela y Noche.
 
 <p align="center">
-  <img alt="La misma pantalla de inicio con otro tema" src="capturas/temas.jpg" width="860">
+  <img alt="La misma pantalla de inicio con otro tema" src="docs/screenshots/es/themes.jpg" width="860">
 </p>
 
 ## Probalo

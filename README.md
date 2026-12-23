@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img alt="At work: what the audience sees, the scenes below and the tools for the job on the sides" src="capturas/en/trabajo.jpg" width="860">
+  <img alt="The start screen: templates, saved work and the assistant" src="docs/screenshots/en/start.jpg" width="860">
 </p>
 
 In a hybrid meeting, those at home usually see a distant table and hear half of it. OurMeet shows them who is
@@ -31,11 +31,11 @@ speaking, the document and the topic, and keeps the recording for whoever could 
 - **Ask for what you need in plain words.** "Set up Monday's meeting with the pending topics", "What was left
   pending from last Monday?". The built-in assistant does it.
 
-## Start from a meeting, not from a blank screen
-
 <p align="center">
-  <img alt="The start screen: templates, saved work and the assistant" src="capturas/en/inicio.jpg" width="860">
+  <img alt="At work: what the audience sees, the scenes below and the tools for the job on the sides" src="docs/screenshots/en/work.jpg" width="860">
 </p>
+
+## Start from a meeting, not from a blank screen
 
 | Template | When to use it |
 |---|---|
@@ -50,7 +50,7 @@ recording: prepare, invite, test, meeting, finish.
 Four themes change the whole look with one click: Coral, Forest, Plum and Night.
 
 <p align="center">
-  <img alt="The same start screen in another theme" src="capturas/en/temas.jpg" width="860">
+  <img alt="The same start screen in another theme" src="docs/screenshots/en/themes.jpg" width="860">
 </p>
 
 ## Try it
