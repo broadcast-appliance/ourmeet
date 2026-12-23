@@ -1,6 +1,6 @@
 [English](README.md) · **Español**
 
-<h1 align="center">Broadcast Appliance Reuniones</h1>
+<h1 align="center">OurMeet</h1>
 
 <p align="center">
   <strong>Un enlace, una sala, y queda grabada.</strong><br>
@@ -14,10 +14,10 @@
 </p>
 
 <p align="center">
-  <img alt="La pantalla de inicio: plantillas, lo guardado y el asistente" src="capturas/inicio.png" width="860">
+  <img alt="Trabajando: lo que ve el público, las escenas abajo y lo propio del oficio a los costados" src="capturas/trabajo.jpg" width="860">
 </p>
 
-En una reunión híbrida, los que están en su casa suelen ver una mesa a lo lejos y escuchar la mitad. Reuniones les
+En una reunión híbrida, los que están en su casa suelen ver una mesa a lo lejos y escuchar la mitad. OurMeet les
 muestra quién habla, el documento y el tema, y guarda la grabación para el que no pudo estar.
 
 ## Qué podés hacer
@@ -33,6 +33,10 @@ muestra quién habla, el documento y el tema, y guarda la grabación para el que
 
 ## Arrancá con una reunión armada, no con una pantalla vacía
 
+<p align="center">
+  <img alt="La pantalla de inicio: plantillas, lo guardado y el asistente" src="capturas/inicio.jpg" width="860">
+</p>
+
 | Plantilla | Para cuándo |
 |---|---|
 | **Reunión chica** | Hasta diez personas |
@@ -46,7 +50,7 @@ grabación: preparar, invitar, probar, reunión y terminar.
 Cuatro temas cambian todo el aspecto con un clic: Coral, Bosque, Ciruela y Noche.
 
 <p align="center">
-  <img alt="La misma pantalla de inicio con otro tema" src="capturas/temas.png" width="860">
+  <img alt="La misma pantalla de inicio con otro tema" src="capturas/temas.jpg" width="860">
 </p>
 
 ## Probalo
@@ -59,12 +63,12 @@ Necesitás Windows 10 (1809) o posterior de 64 bits, o una Mac con Apple Silicon
 Con los dos repositorios uno al lado del otro:
 
 ```bash
-git clone https://github.com/broadcast-appliance/reuniones.git
+git clone https://github.com/broadcast-appliance/ourmeet.git
 git clone https://github.com/blairq/broadcast-appliance.git
 cd broadcast-appliance
-git checkout "$(cat ../reuniones/BASE)"
+git checkout "$(cat ../ourmeet/BASE)"
 make deps
-make app VERSION_ARCHIVO=../reuniones/version.json BUILD_DIR=build/reuniones
+make app VERSION_ARCHIVO=../ourmeet/version.json BUILD_DIR=build/ourmeet
 ```
 
 Estos comandos son para Mac. La
@@ -80,7 +84,7 @@ herramientas hacen falta antes y los pasos para Windows.
 
 ## Cómo está hecho
 
-Reuniones es una versión de [Broadcast Appliance](https://github.com/blairq/broadcast-appliance), un estudio
+OurMeet es una versión de [Broadcast Appliance](https://github.com/blairq/broadcast-appliance), un estudio
 libre de producción en vivo. Usa el mismo motor y muestra solo lo que hace falta para este trabajo. Este
 repositorio guarda los ajustes de la versión; el código del programa, y el lugar para avisar de problemas o
 colaborar, es el repositorio principal. Los archivos de acá se generan desde ahí, así que los cambios van allá.

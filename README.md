@@ -1,6 +1,6 @@
 **English** · [Español](README.es.md)
 
-<h1 align="center">Broadcast Appliance Reuniones</h1>
+<h1 align="center">OurMeet</h1>
 
 <p align="center">
   <strong>One link, one room, and it is recorded.</strong><br>
@@ -14,10 +14,10 @@
 </p>
 
 <p align="center">
-  <img alt="The start screen: templates, saved work and the assistant" src="capturas/inicio.png" width="860">
+  <img alt="At work: what the audience sees, the scenes below and the tools for the job on the sides" src="capturas/en/trabajo.jpg" width="860">
 </p>
 
-In a hybrid meeting, those at home usually see a distant table and hear half of it. Reuniones shows them who is
+In a hybrid meeting, those at home usually see a distant table and hear half of it. OurMeet shows them who is
 speaking, the document and the topic, and keeps the recording for whoever could not come.
 
 ## What you can do
@@ -33,6 +33,10 @@ speaking, the document and the topic, and keeps the recording for whoever could 
 
 ## Start from a meeting, not from a blank screen
 
+<p align="center">
+  <img alt="The start screen: templates, saved work and the assistant" src="capturas/en/inicio.jpg" width="860">
+</p>
+
 | Template | When to use it |
 |---|---|
 | **Small meeting** | Up to ten people |
@@ -46,7 +50,7 @@ recording: prepare, invite, test, meeting, finish.
 Four themes change the whole look with one click: Coral, Forest, Plum and Night.
 
 <p align="center">
-  <img alt="The same start screen in another theme" src="capturas/temas.png" width="860">
+  <img alt="The same start screen in another theme" src="capturas/en/temas.jpg" width="860">
 </p>
 
 ## Try it
@@ -59,12 +63,12 @@ You need Windows 10 (1809) or later, 64-bit, or a Mac with Apple Silicon and mac
 With both repositories side by side:
 
 ```bash
-git clone https://github.com/broadcast-appliance/reuniones.git
+git clone https://github.com/broadcast-appliance/ourmeet.git
 git clone https://github.com/blairq/broadcast-appliance.git
 cd broadcast-appliance
-git checkout "$(cat ../reuniones/BASE)"
+git checkout "$(cat ../ourmeet/BASE)"
 make deps
-make app VERSION_ARCHIVO=../reuniones/version.json BUILD_DIR=build/reuniones
+make app VERSION_ARCHIVO=../ourmeet/version.json BUILD_DIR=build/ourmeet
 ```
 
 These commands are for a Mac. The
@@ -80,7 +84,7 @@ need first and the steps for Windows.
 
 ## How it is made
 
-Reuniones is an edition of [Broadcast Appliance](https://github.com/blairq/broadcast-appliance), a free live
+OurMeet is an edition of [Broadcast Appliance](https://github.com/blairq/broadcast-appliance), a free live
 production studio. It runs on the same engine and shows only what this job needs. This repository holds the
 settings of the edition; the program's code, and the place to report problems or contribute, is the main
 repository. The files here are generated from it, so changes belong there.
