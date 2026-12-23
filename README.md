@@ -63,12 +63,12 @@ You need Windows 10 (1809) or later, 64-bit, or a Mac with Apple Silicon and mac
 With both repositories side by side:
 
 ```bash
-git clone https://github.com/broadcast-appliance/ourmeet.git
+git clone https://github.com/broadcast-appliance/reuniones.git
 git clone https://github.com/blairq/broadcast-appliance.git
 cd broadcast-appliance
-git checkout "$(cat ../ourmeet/BASE)"
+git checkout "$(cat ../reuniones/BASE)"
 make deps
-make app VERSION_ARCHIVO=../ourmeet/version.json BUILD_DIR=build/ourmeet
+make app VERSION_ARCHIVO=../reuniones/version.json BUILD_DIR=build/reuniones
 ```
 
 These commands are for a Mac. The
