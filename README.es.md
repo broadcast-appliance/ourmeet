@@ -1,0 +1,90 @@
+[English](README.md) · **Español**
+
+<h1 align="center">Broadcast Appliance Reuniones</h1>
+
+<p align="center">
+  <strong>Un enlace, una sala, y queda grabada.</strong><br>
+  Reuniones con unos en la mesa y otros en su casa, donde todos ven lo mismo.
+</p>
+
+<p align="center">
+  <img alt="Estado: beta" src="https://img.shields.io/badge/estado-beta-orange">
+  <img alt="Windows y macOS" src="https://img.shields.io/badge/Windows%20%C2%B7%20macOS-1d56c9">
+  <a href="LICENSE"><img alt="Licencia: GPL-3.0" src="https://img.shields.io/badge/licencia-GPL--3.0-2ea44f"></a>
+</p>
+
+<p align="center">
+  <img alt="La pantalla de inicio: plantillas, lo guardado y el asistente" src="capturas/inicio.png" width="860">
+</p>
+
+En una reunión híbrida, los que están en su casa suelen ver una mesa a lo lejos y escuchar la mitad. Reuniones les
+muestra quién habla, el documento y el tema, y guarda la grabación para el que no pudo estar.
+
+## Qué podés hacer
+
+- **Invitar con un enlace.** Entran desde el navegador con cámara y micrófono, sin instalar nada. Vos los hacés
+  pasar desde la sala de espera.
+- **No irse de tema.** La lista está siempre a la vista, con el que se está tratando marcado.
+- **Mostrar el documento, el grupo o al que habla.** Cambiás con un clic.
+- **Ordenar la palabra.** Una lista de oradores para cuando todos quieren hablar a la vez.
+- **Quedarte con la grabación en tu computadora.** Y compartir los documentos en una página al terminar.
+- **Pedir lo que necesitás con tus palabras.** «Armá la reunión del lunes con los temas pendientes», «¿Qué quedó
+  pendiente del lunes pasado?». El asistente incluido lo hace.
+
+## Arrancá con una reunión armada, no con una pantalla vacía
+
+| Plantilla | Para cuándo |
+|---|---|
+| **Reunión chica** | Hasta diez personas |
+| **Sala y remotos** | Unos en la mesa, otros en su casa |
+| **Directorio** | Temas, documentos y minuta |
+| **Presentar a un cliente** | Tu pantalla y tu cámara |
+
+Tus reuniones aparecen en el inicio, listas para repetirlas. Cinco pasos te llevan desde los documentos hasta la
+grabación: preparar, invitar, probar, reunión y terminar.
+
+Cuatro temas cambian todo el aspecto con un clic: Coral, Bosque, Ciruela y Noche.
+
+<p align="center">
+  <img alt="La misma pantalla de inicio con otro tema" src="capturas/temas.png" width="860">
+</p>
+
+## Probalo
+
+> [!NOTE]
+> Todavía no hay un instalador para bajar. El primero va a aparecer en **Releases**, en este repositorio.
+> Mientras tanto se puede compilar.
+
+Necesitás Windows 10 (1809) o posterior de 64 bits, o una Mac con Apple Silicon y macOS 13.3 o posterior.
+Con los dos repositorios uno al lado del otro:
+
+```bash
+git clone https://github.com/broadcast-appliance/reuniones.git
+git clone https://github.com/blairq/broadcast-appliance.git
+cd broadcast-appliance
+git checkout "$(cat ../reuniones/BASE)"
+make deps
+make app VERSION_ARCHIVO=../reuniones/version.json BUILD_DIR=build/reuniones
+```
+
+Estos comandos son para Mac. La
+[guía para compilar](https://github.com/blairq/broadcast-appliance/blob/master/docs/es/compilar.md) dice qué
+herramientas hacen falta antes y los pasos para Windows.
+
+## Conviene saber
+
+- **La ventana está en español y en inglés.** Al asistente le podés escribir en tu idioma.
+- **El asistente usa una cuenta tuya:** Claude o Google Antigravity o, en «Avanzado», OpenCode o una clave de
+  API. Todo lo demás anda sin él.
+- **Es una beta.** Ensayá con tus equipos y tu conexión antes de algo importante.
+
+## Cómo está hecho
+
+Reuniones es una versión de [Broadcast Appliance](https://github.com/blairq/broadcast-appliance), un estudio
+libre de producción en vivo. Usa el mismo motor y muestra solo lo que hace falta para este trabajo. Este
+repositorio guarda los ajustes de la versión; el código del programa, y el lugar para avisar de problemas o
+colaborar, es el repositorio principal. Los archivos de acá se generan desde ahí, así que los cambios van allá.
+
+## Licencia
+
+Software libre, [GPL-3.0](LICENSE).

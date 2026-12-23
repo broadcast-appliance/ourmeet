@@ -1,42 +1,90 @@
-# Broadcast Appliance Reuniones
+**English** · [Español](README.es.md)
 
-La ventana de una reunión de trabajo, con gente en la sala y a distancia.
+<h1 align="center">Broadcast Appliance Reuniones</h1>
 
-![Al abrir: elegís una plantilla o seguís con lo guardado.](capturas/inicio.png)
+<p align="center">
+  <strong>One link, one room, and it is recorded.</strong><br>
+  Meetings with some people at the table and others at home, where everyone sees the same thing.
+</p>
 
-*Al abrir: elegís una plantilla o seguís con lo guardado.*
+<p align="center">
+  <img alt="Status: beta" src="https://img.shields.io/badge/status-beta-orange">
+  <img alt="Windows and macOS" src="https://img.shields.io/badge/Windows%20%C2%B7%20macOS-1d56c9">
+  <a href="LICENSE"><img alt="License: GPL-3.0" src="https://img.shields.io/badge/license-GPL--3.0-2ea44f"></a>
+</p>
 
-![Trabajando: lo que se ve y lo propio del oficio, en una pantalla.](capturas/trabajo.png)
+<p align="center">
+  <img alt="The start screen: templates, saved work and the assistant" src="capturas/inicio.png" width="860">
+</p>
 
-*Trabajando: lo que se ve y lo propio del oficio, en una pantalla.*
+In a hybrid meeting, those at home usually see a distant table and hear half of it. Reuniones shows them who is
+speaking, the document and the topic, and keeps the recording for whoever could not come.
 
-![Los temas: se cambian con un toque.](capturas/temas.png)
+## What you can do
 
-*Los temas: se cambian con un toque.*
+- **Invite with a link.** People join from their browser with camera and microphone, with nothing to install. You
+  let them in from the waiting room.
+- **Keep to the topics.** The list is always in view, with the one you are discussing marked.
+- **Show the document, the group or whoever is speaking.** You switch with one click.
+- **Keep turns in order.** A speakers' list for when everyone wants to talk at once.
+- **Keep the recording on your own computer.** And share the documents on a page when you finish.
+- **Ask for what you need in plain words.** "Set up Monday's meeting with the pending topics", "What was left
+  pending from last Monday?". The built-in assistant does it.
 
-Es una versión de [Broadcast Appliance](https://github.com/blairq/broadcast-appliance): el mismo motor,
-con una ventana hecha para ese trabajo y solo lo que hace falta. Trae las plantillas de:
+## Start from a meeting, not from a blank screen
 
-- Reunión chica
-- Reunión de trabajo híbrida
-- Reunión de directorio
-- Presentación a un cliente
-
-Temas para elegir con un toque: Coral, Bosque, Ciruela y Noche.
-
-Trae un asistente al que se le pide en palabras. La primera vez se elige con qué anda: Claude o
-Antigravity con la cuenta de cada persona o, en «Avanzado», OpenCode o una clave de API.
-
-## Este repositorio
-
-No tiene el código del programa: dice cómo se arma esta versión. Lo genera `tools/derivados.py` del
-repositorio base a partir de `versiones/reuniones/`, así que **los cambios se hacen allá**: lo que se
-edite acá se pisa.
-
-| Archivo | Qué es |
+| Template | When to use it |
 |---|---|
-| `version.json` | el nombre, la ventana, qué módulos no trae y qué plantillas ofrece |
-| `BASE` | con qué versión de la base se compila; se actualiza sola cuando sale una nueva y pasa las pruebas |
-| `.github/workflows/compilar.yml` | compila y prueba para Windows y Linux; publicar es a mano |
+| **Small meeting** | Up to ten people |
+| **Room and remote** | Some at the table, others at home |
+| **Board** | Topics, documents and minutes |
+| **Present to a client** | Your screen and your camera |
 
-Software libre, GPL-3.0, como la base.
+Your meetings appear on the start screen, ready to repeat. Five steps take you from the documents to the
+recording: prepare, invite, test, meeting, finish.
+
+Four themes change the whole look with one click: Coral, Forest, Plum and Night.
+
+<p align="center">
+  <img alt="The same start screen in another theme" src="capturas/temas.png" width="860">
+</p>
+
+## Try it
+
+> [!NOTE]
+> There is no installer to download yet. The first one will appear under **Releases** in this repository.
+> Until then, you can build it from source.
+
+You need Windows 10 (1809) or later, 64-bit, or a Mac with Apple Silicon and macOS 13.3 or later.
+With both repositories side by side:
+
+```bash
+git clone https://github.com/broadcast-appliance/reuniones.git
+git clone https://github.com/blairq/broadcast-appliance.git
+cd broadcast-appliance
+git checkout "$(cat ../reuniones/BASE)"
+make deps
+make app VERSION_ARCHIVO=../reuniones/version.json BUILD_DIR=build/reuniones
+```
+
+These commands are for a Mac. The
+[build guide](https://github.com/blairq/broadcast-appliance/blob/master/docs/en/building.md) lists the tools you
+need first and the steps for Windows.
+
+## Good to know
+
+- **The interface comes in English and Spanish.** You can write to the assistant in your own language.
+- **The assistant uses an account of yours:** Claude or Google Antigravity, or, under "Advanced", OpenCode or
+  an API key. Everything else works without it.
+- **This is a beta.** Rehearse with your own equipment and connection before anything important.
+
+## How it is made
+
+Reuniones is an edition of [Broadcast Appliance](https://github.com/blairq/broadcast-appliance), a free live
+production studio. It runs on the same engine and shows only what this job needs. This repository holds the
+settings of the edition; the program's code, and the place to report problems or contribute, is the main
+repository. The files here are generated from it, so changes belong there.
+
+## License
+
+Free software under the [GPL-3.0](LICENSE).
