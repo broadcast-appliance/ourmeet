@@ -1,67 +1,165 @@
-[English](README.md) · **Español**
-
-<h1 align="center">OurMeet</h1>
-
 <p align="center">
-  <strong>Un enlace para entrar, los temas con su tiempo y la minuta escrita.</strong><br>
-  Reuniones con unos en la mesa y otros en su casa, donde todos ven lo mismo.
+  <img alt="OurMeet. Un enlace para entrar, los temas con su tiempo y la minuta escrita." src="docs/art/es/hero.webp" width="100%">
 </p>
 
 <p align="center">
-  <img alt="Estado: beta" src="https://img.shields.io/badge/estado-beta-orange">
-  <img alt="Windows y macOS" src="https://img.shields.io/badge/Windows%20%C2%B7%20macOS-1d56c9">
-  <a href="LICENSE"><img alt="Licencia: GPL-3.0" src="https://img.shields.io/badge/licencia-GPL--3.0-2ea44f"></a>
+  <a href="README.md">English</a> · <strong>Español</strong><br><br>
+  <a href="https://github.com/broadcast-appliance/ourmeet/releases"><img alt="Bajar para Windows o Mac" src="https://img.shields.io/badge/Bajar-Windows%20%C2%B7%20Mac-ff6a2b?style=for-the-badge"></a>
+  <img alt="Estado: beta" src="https://img.shields.io/badge/estado-beta-555?style=for-the-badge">
+  <a href="LICENSE"><img alt="Licencia: GPL-3.0" src="https://img.shields.io/badge/licencia-GPL--3.0-2ea44f?style=for-the-badge"></a>
 </p>
 
 <p align="center">
-  <img alt="La pantalla de inicio: plantillas, lo guardado y el asistente" src="docs/screenshots/es/start.jpg" width="860">
+  <a href="#qué-podés-hacer">Qué hace</a> ·
+  <a href="#bajalo">Bajalo</a> ·
+  <a href="#conviene-saber">Conviene saber</a> ·
+  <a href="#la-familia">La familia</a>
 </p>
 
-En una reunión híbrida, los que están en su casa suelen ver una mesa a lo lejos y escuchar la mitad. OurMeet les
+**Reuniones con unos en la mesa y otros en su casa, donde todos ven lo mismo.** En una reunión híbrida, los que están en su casa suelen ver una mesa a lo lejos y escuchar la mitad. OurMeet les
 muestra quién habla, el documento y el tema, y guarda la grabación para el que no pudo estar.
+
+<p align="center">
+  <img alt="El programa al abrir, el inicio con sus plantillas, la pantalla de trabajo y los cuatro temas" src="docs/art/es/tour.gif" width="100%">
+</p>
 
 ## Qué podés hacer
 
-- **Invitar con un enlace.** Entran desde el navegador con cámara y micrófono, sin instalar nada. Vos los hacés
-  pasar desde la sala de espera.
-- **Terminar a hora.** Cada tema tiene sus minutos y quién lo lleva. Ves cuánto queda y a qué hora se termina de
-  verdad.
-- **Anotar quién hace qué.** Decisiones, tareas con nombre y fecha, y lo que quedó sin resolver. Si falta quién o
-  cuándo, te lo marca. Lo marcado «Solo para nosotros» no sale en la página, ni en la minuta, ni en la imagen.
-- **Tener la minuta escrita al terminar.** La entera para todos y a cada uno lo suyo. La próxima reunión arranca con
-  lo que quedó pendiente.
-- **Mostrar el documento, el grupo o al que habla.** Cambiás con un clic.
-- **Usar los micrófonos Bosch de la mesa.** Si tu sala los tiene, al abrirse uno aparece el nombre y la cámara de quien
-  habla, y siempre podés pasar a mano. Por ahora está probado con un equipo simulado.
-- **Ordenar la palabra.** Las manos levantadas aparecen en orden, y el que no puede hablar escribe en el chat.
-- **Tener a la vista de qué se habla.** El tema, hasta qué hora y qué sigue, adentro de la imagen, con el tema y la letra
-  que elijas.
-- **Tapar lo que no tiene que salir.** Los avisos de la computadora o una columna de precios, arrastrando sobre la imagen.
-- **Poner subtítulos con un botón.** Lo que se dice en la sala aparece escrito en la imagen para quien necesita leerlo.
-- **Saber antes de empezar si está todo.** Micrófono, cámara, enlace y lugar para grabar, con qué hacer si algo falta.
-- **Quedarte con la grabación en tu computadora.** Los que entraron por el enlace ven que se está grabando.
-- **Darle a cada reunión su página.** Temas con su hora, documentos, decisiones y las tareas de cada uno, solo para
-  quien tiene el enlace. El que faltó se pone al día ahí.
-- **Que no salga a internet.** Transmitir es un paso aparte y se decide a propósito.
-- **Pedir lo que necesitás con tus palabras.** «Armá la reunión del lunes con los temas pendientes», «¿Qué quedó
-  pendiente del lunes pasado?». El asistente incluido lo hace.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/art/icons/link.svg" width="36" height="36" alt=""><br>
+      <strong>Invitar con un enlace</strong><br>
+      Entran desde el navegador con cámara y micrófono, sin instalar nada. Vos los hacés pasar desde la sala de espera.
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/art/icons/timer.svg" width="36" height="36" alt=""><br>
+      <strong>Terminar a hora</strong><br>
+      Cada tema tiene sus minutos y quién lo lleva. Ves cuánto queda y a qué hora se termina de verdad.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/art/icons/square-check.svg" width="36" height="36" alt=""><br>
+      <strong>Anotar quién hace qué</strong><br>
+      Decisiones, tareas con nombre y fecha, y lo que quedó sin resolver. Si falta quién o cuándo, te lo marca. Lo marcado «Solo para nosotros» no sale en la página, ni en la minuta, ni en la imagen.
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/art/icons/file-text.svg" width="36" height="36" alt=""><br>
+      <strong>Tener la minuta escrita al terminar</strong><br>
+      La entera para todos y a cada uno lo suyo. La próxima reunión arranca con lo que quedó pendiente.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/art/icons/presentation.svg" width="36" height="36" alt=""><br>
+      <strong>Mostrar el documento, el grupo o al que habla</strong><br>
+      Cambiás con un clic.
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/art/icons/mic.svg" width="36" height="36" alt=""><br>
+      <strong>Usar los micrófonos Bosch de la mesa</strong><br>
+      Si tu sala los tiene, al abrirse uno aparece el nombre y la cámara de quien habla, y siempre podés pasar a mano. Por ahora está probado con un equipo simulado.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/art/icons/hand.svg" width="36" height="36" alt=""><br>
+      <strong>Ordenar la palabra</strong><br>
+      Las manos levantadas aparecen en orden, y el que no puede hablar escribe en el chat.
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/art/icons/eye.svg" width="36" height="36" alt=""><br>
+      <strong>Tener a la vista de qué se habla</strong><br>
+      El tema, hasta qué hora y qué sigue, adentro de la imagen, con el tema y la letra que elijas.
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" width="50%" valign="top">
+      <img src="docs/art/icons/sparkles.svg" width="36" height="36" alt=""><br>
+      <strong>Pedir lo que necesitás con tus palabras</strong><br>
+      «Armá la reunión del lunes con los temas pendientes», «¿Qué quedó pendiente del lunes pasado?». El asistente incluido lo hace.
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><strong>Y 6 cosas más</strong></summary>
+<br>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/art/icons/eye-off.svg" width="36" height="36" alt=""><br>
+      <strong>Tapar lo que no tiene que salir</strong><br>
+      Los avisos de la computadora o una columna de precios, arrastrando sobre la imagen.
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/art/icons/captions.svg" width="36" height="36" alt=""><br>
+      <strong>Poner subtítulos con un botón</strong><br>
+      Lo que se dice en la sala aparece escrito en la imagen para quien necesita leerlo.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/art/icons/circle-check.svg" width="36" height="36" alt=""><br>
+      <strong>Saber antes de empezar si está todo</strong><br>
+      Micrófono, cámara, enlace y lugar para grabar, con qué hacer si algo falta.
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/art/icons/hard-drive.svg" width="36" height="36" alt=""><br>
+      <strong>Quedarte con la grabación en tu computadora</strong><br>
+      Los que entraron por el enlace ven que se está grabando.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/art/icons/app-window.svg" width="36" height="36" alt=""><br>
+      <strong>Darle a cada reunión su página</strong><br>
+      Temas con su hora, documentos, decisiones y las tareas de cada uno, solo para quien tiene el enlace. El que faltó se pone al día ahí.
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/art/icons/globe-lock.svg" width="36" height="36" alt=""><br>
+      <strong>Que no salga a internet</strong><br>
+      Transmitir es un paso aparte y se decide a propósito.
+    </td>
+  </tr>
+</table>
+
+</details>
 
 <p align="center">
-  <img alt="Trabajando: lo que ve el público, las escenas abajo y lo propio del oficio a los costados" src="docs/screenshots/es/work.jpg" width="860">
-</p>
-
-<p align="center">
-  <img alt="La página que abre el público en su teléfono o su computadora" src="docs/screenshots/es/page.jpg" width="600">
+  <img alt="Trabajando: lo que ve el público, las escenas y las herramientas del oficio. A la derecha, la página que abre el público" src="docs/art/es/in-use.webp" width="100%">
 </p>
 
 ## Arrancá con una reunión armada, no con una pantalla vacía
 
-| Plantilla | Para cuándo |
-|---|---|
-| **Reunión chica** | Hasta diez personas |
-| **Reunión de trabajo híbrida** | Unos en la mesa, otros en su casa |
-| **Reunión de directorio** | Temas, documentos y minuta |
-| **Presentación a un cliente** | Tu pantalla y tu cámara |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/art/templates/reunion-chica.webp" alt="" width="100%"><br>
+      <strong>Reunión chica</strong><br>
+      Hasta diez personas
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/art/templates/reunion-hibrida.webp" alt="" width="100%"><br>
+      <strong>Reunión de trabajo híbrida</strong><br>
+      Unos en la mesa, otros en su casa
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/art/templates/directorio.webp" alt="" width="100%"><br>
+      <strong>Reunión de directorio</strong><br>
+      Temas, documentos y minuta
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/art/templates/presentacion-cliente.webp" alt="" width="100%"><br>
+      <strong>Presentación a un cliente</strong><br>
+      Tu pantalla y tu cámara
+    </td>
+  </tr>
+</table>
 
 Tus reuniones aparecen en el inicio, listas para repetirlas. Seis pasos te llevan desde los temas hasta la
 minuta: preparar, invitar, probar, mostrar, reunión y terminar.
@@ -69,17 +167,32 @@ minuta: preparar, invitar, probar, mostrar, reunión y terminar.
 Cuatro temas cambian todo el aspecto con un clic: Coral, Bosque, Ciruela y Noche.
 
 <p align="center">
-  <img alt="La misma pantalla de inicio con otro tema" src="docs/screenshots/es/themes.jpg" width="860">
+  <img alt="La pantalla de inicio en sus cuatro temas" src="docs/art/es/themes.webp" width="100%">
 </p>
 
-## Probalo
+## Bajalo
 
-> [!NOTE]
-> Todavía no hay un instalador para bajar. El primero va a aparecer en **Releases**, en este repositorio.
-> Mientras tanto se puede compilar.
+| Tu computadora | Qué bajar de [**Releases**](https://github.com/broadcast-appliance/ourmeet/releases) |
+|---|---|
+| **Windows** 10 (1809) o posterior, de 64 bits | El `.zip` de Windows. Se descomprime en una carpeta y se abre: no se instala nada. |
+| **Mac** con Apple Silicon y macOS 13.3 o posterior | El `.dmg`. Se arrastra a Aplicaciones. |
 
-Necesitás Windows 10 (1809) o posterior de 64 bits, o una Mac con Apple Silicon y macOS 13.3 o posterior.
-Con los dos repositorios uno al lado del otro:
+<details>
+<summary><strong>La primera vez que lo abrís</strong></summary>
+<br>
+
+- **Windows.** Si aparece «Windows protegió su PC», elegí *Más información → Ejecutar de todas formas*. Si pregunta el
+  firewall, permití el acceso en tu red, así pueden entrar los teléfonos.
+- **Mac.** El programa no está firmado con un certificado de Apple. Abrilo una vez y después andá a *Ajustes del
+  Sistema → Privacidad y seguridad → Abrir igualmente*. El primer arranque puede tardar unos 40 segundos.
+
+</details>
+
+<details>
+<summary><strong>Compilarlo desde el código</strong></summary>
+<br>
+
+Con los dos repositorios uno al lado del otro, en una Mac:
 
 ```bash
 git clone https://github.com/broadcast-appliance/ourmeet.git
@@ -90,24 +203,42 @@ make deps
 make app VERSION_ARCHIVO=../ourmeet/version.json BUILD_DIR=build/ourmeet
 ```
 
-Estos comandos son para Mac. La
-[guía para compilar](https://github.com/blairq/broadcast-appliance/blob/master/docs/es/compilar.md) dice qué
+La [guía para compilar](https://github.com/blairq/broadcast-appliance/blob/master/docs/es/compilar.md) dice qué
 herramientas hacen falta antes y los pasos para Windows.
+
+</details>
 
 ## Conviene saber
 
+- **Es una beta.** Ensayá con tus equipos y tu conexión antes de algo importante.
 - **La ventana está en español y en inglés.** Al asistente le podés escribir en tu idioma.
 - **El asistente usa una cuenta tuya:** Claude o Google Antigravity o, en «Avanzado», OpenCode o una clave de
   API. Todo lo demás anda sin él.
-- **Es una beta.** Ensayá con tus equipos y tu conexión antes de algo importante.
 
-## Cómo está hecho
+## La familia
 
-OurMeet es una versión de [Broadcast Appliance](https://github.com/blairq/broadcast-appliance), un estudio
-libre de producción en vivo. Usa el mismo motor y muestra solo lo que hace falta para este trabajo. Este
-repositorio guarda los ajustes de la versión; el código del programa, y el lugar para avisar de problemas o
-colaborar, es el repositorio principal. Los archivos de acá se generan desde ahí, así que los cambios van allá.
+OurMeet es una de las diez versiones de [Broadcast Appliance](https://github.com/blairq/broadcast-appliance), un
+estudio libre de producción en vivo. Todas usan el mismo motor y cada una muestra solo lo que hace falta para su trabajo.
 
-## Licencia
+<p align="center">
+  <a href="https://github.com/broadcast-appliance/ourclass/blob/main/README.es.md"><img alt="OurClass: Para docentes" src="docs/art/family/ourclass.webp" width="19%"></a>
+  <a href="https://github.com/broadcast-appliance/ourmeet/blob/main/README.es.md"><img alt="OurMeet: Para equipos" src="docs/art/family/ourmeet.webp" width="19%"></a>
+  <a href="https://github.com/broadcast-appliance/ourcouncil/blob/main/README.es.md"><img alt="OurCouncil: Para concejos y legislaturas" src="docs/art/family/ourcouncil.webp" width="19%"></a>
+  <a href="https://github.com/broadcast-appliance/ourworship/blob/main/README.es.md"><img alt="OurWorship: Para comunidades de fe" src="docs/art/family/ourworship.webp" width="19%"></a>
+  <a href="https://github.com/broadcast-appliance/ourassembly/blob/main/README.es.md"><img alt="OurAssembly: Para consorcios, clubes y cooperativas" src="docs/art/family/ourassembly.webp" width="19%"></a>
+  <a href="https://github.com/broadcast-appliance/oursummit/blob/main/README.es.md"><img alt="OurSummit: Para conferencias y charlas" src="docs/art/family/oursummit.webp" width="19%"></a>
+  <a href="https://github.com/broadcast-appliance/ourshow/blob/main/README.es.md"><img alt="OurShow: Para streamers y podcasts" src="docs/art/family/ourshow.webp" width="19%"></a>
+  <a href="https://github.com/broadcast-appliance/ourmatch/blob/main/README.es.md"><img alt="OurMatch: Para clubes y ligas" src="docs/art/family/ourmatch.webp" width="19%"></a>
+  <a href="https://github.com/broadcast-appliance/oursigns/blob/main/README.es.md"><img alt="OurSigns: Para comercios y salas de espera" src="docs/art/family/oursigns.webp" width="19%"></a>
+  <a href="https://github.com/broadcast-appliance/ourceremony/blob/main/README.es.md"><img alt="OurCeremony: Para escuelas y actos" src="docs/art/family/ourceremony.webp" width="19%"></a>
+</p>
 
-Software libre, [GPL-3.0](LICENSE).
+Este repositorio guarda los ajustes de la versión y se genera desde el
+[repositorio principal](https://github.com/blairq/broadcast-appliance): ahí está el código, y ahí se avisan los problemas
+y se colabora.
+
+<p align="center">
+  <a href="https://github.com/broadcast-appliance">Todas las versiones</a> ·
+  <a href="docs/IMAGE-PROMPTS.es.md">Cómo se hicieron las ilustraciones</a> ·
+  <a href="LICENSE">Software libre, GPL-3.0</a>
+</p>
