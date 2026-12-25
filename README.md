@@ -27,7 +27,7 @@ speaking, the document and the topic, and keeps the recording for whoever could 
 - **Finish on time.** Each topic has its minutes and who leads it. You see how much is left and what time it will
   really end.
 - **Write down who does what.** Decisions, tasks with a name and a date, and what was left open. If who or when is
-  missing, it is flagged.
+  missing, it is flagged. Anything marked “Only for us” stays off the page, the minutes and the picture.
 - **Have the minutes written when you finish.** The full version for everyone and each person's own part. The next
   meeting starts with what is still pending.
 - **Show the document, the group or whoever is speaking.** You switch with one click.
@@ -49,6 +49,10 @@ speaking, the document and the topic, and keeps the recording for whoever could 
 
 <p align="center">
   <img alt="At work: what the audience sees, the scenes below and the tools for the job on the sides" src="docs/screenshots/en/work.jpg" width="860">
+</p>
+
+<p align="center">
+  <img alt="The page the audience opens on their phone or computer" src="docs/screenshots/en/page.jpg" width="600">
 </p>
 
 ## Start from a meeting, not from a blank screen

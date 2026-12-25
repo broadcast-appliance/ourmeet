@@ -27,7 +27,7 @@ muestra quién habla, el documento y el tema, y guarda la grabación para el que
 - **Terminar a hora.** Cada tema tiene sus minutos y quién lo lleva. Ves cuánto queda y a qué hora se termina de
   verdad.
 - **Anotar quién hace qué.** Decisiones, tareas con nombre y fecha, y lo que quedó sin resolver. Si falta quién o
-  cuándo, te lo marca.
+  cuándo, te lo marca. Lo marcado «Solo para nosotros» no sale en la página, ni en la minuta, ni en la imagen.
 - **Tener la minuta escrita al terminar.** La entera para todos y a cada uno lo suyo. La próxima reunión arranca con
   lo que quedó pendiente.
 - **Mostrar el documento, el grupo o al que habla.** Cambiás con un clic.
@@ -48,6 +48,10 @@ muestra quién habla, el documento y el tema, y guarda la grabación para el que
 
 <p align="center">
   <img alt="Trabajando: lo que ve el público, las escenas abajo y lo propio del oficio a los costados" src="docs/screenshots/es/work.jpg" width="860">
+</p>
+
+<p align="center">
+  <img alt="La página que abre el público en su teléfono o su computadora" src="docs/screenshots/es/page.jpg" width="600">
 </p>
 
 ## Arrancá con una reunión armada, no con una pantalla vacía
